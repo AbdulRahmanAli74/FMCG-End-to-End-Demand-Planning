@@ -65,6 +65,15 @@ Tested on 2026 at SKU × channel × month level, one month ahead.
 | Linear Regression | 73.4% | -0.8% |
 | Sales forecast | 78.5% | +13.9% |
 
+### Accuracy by aggregation level (2026, one month ahead)
+
+| Level | Sales forecast WMAPE | Blend WMAPE |
+|---|---|---|
+| SKU × channel | 78.5% | 71.3% |
+| SKU | 55.8% | 49.5% |
+| Category | 17.4% | 11.6% |
+| Total company | 13.9% | 7.0% |
+
 Errors are high because demand at this level is intermittent. At total company level,
 a 3-month moving average had a WMAPE of 10.3%.
 
