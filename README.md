@@ -77,11 +77,11 @@ a 3-month moving average had a WMAPE of 10.3%.
 
 ## 📊 Dashboard
 
-### 2027 plan
+### Executive Summary
 ![Executive Summary](Images/Executive_Summary.png)
 
 ### Forecast accuracy
-![Forecast accuracy](Images/Foracast_Analysis.png)
+![Forecast accuracy](Images/Forecast_Analysis.png)
 
 ### Phase-out supply risk
 ![Inventory Analysis](Images/Inventory.png)
