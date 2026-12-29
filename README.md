@@ -81,7 +81,7 @@ a 3-month moving average had a WMAPE of 10.3%.
 ![Executive Summary](Images/Executive_Summary.png)
 
 ### Forecast accuracy
-![Forecast accuracy](Images/Forecast_Analysis.png)
+![Forecast accuracy](Images/Forecast_Accuracy.png)
 
 ### Phase-out supply risk
 ![Inventory Analysis](Images/Inventory.png)
