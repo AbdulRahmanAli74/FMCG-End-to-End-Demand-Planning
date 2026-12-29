@@ -50,7 +50,7 @@ Returns and other cancellations are kept separate.
 | 5 | **Simple beat complex:** machine learning did not outperform the blend | Keep the explainable method |
 | 6 | **Inventory allocation:** shortage was 8.7% for C items and 6.0% for B, but 1.8% for A | Rebalance buffers instead of raising stock everywhere |
 
-Details are in [findings.md](findings.md).
+Details are in [findings.md](Findings.md).
 
 ## 📈 Forecasting results
 
@@ -77,43 +77,43 @@ a 3-month moving average had a WMAPE of 10.3%.
 
 ## 📊 Dashboard
 
+### 2027 plan
+![Executive Summary](Images/Executive_Summary.png)
+
 ### Forecast accuracy
-![Forecast accuracy](images/forecast_accuracy.png)
+![Forecast accuracy](Images/Foracast_Analysis.png)
 
 ### Phase-out supply risk
-![Phase-out risk](images/phase_out_risk.png)
+![Inventory Analysis](Images/Inventory.png)
 
 ### Shortage analysis
-![Shortage analysis](images/shortage_analysis.png)
+![Shortage analysis](Images/Shortage_Analysis.png)
 
 ### 2027 plan
-![2027 plan](images/plan_2027.png)
+![2027 plan](Images/Plan_2027.png)
 
 ## 📁 Repository structure
 
 ```
-├── data/        CSV files
+├── data/        Zib file
 ├── sql/         analysis queries
 ├── python/      forecasting.ipynb
 ├── powerbi/     dashboard (.pbix)
-├── images/      dashboard screenshots
-└── findings.md
+├── Images      dashboard screenshots
+└── Findings.md
 ```
 
 ## ▶️ How to run
 
 1. Create a SQL Server database named `freshway` and import the CSV files into the `stg` schema.
 2. Run the queries in `sql/`, including the view `stg.v_Forecast_Accuracy`.
-3. `pip install pandas numpy sqlalchemy pyodbc matplotlib scikit-learn lightgbm`
-4. Set your server name in the notebook and run all cells.
-5. Open the Power BI file and point it to your server.
+3. Set your server name in the notebook and run all cells.
+4. Open the Power BI file and point it to your server.
 
 ## ⚠️ Limitations
 
-- Synthetic data; the sales forecast was generated artificially, so the improvement does not prove
-  real-world performance.
+- Synthetic data; the sales forecast was generated artificially.
 - The blend was chosen by comparing methods on the 2026 test year, so its score may be optimistic.
 - Accuracy was tested one month ahead, not across the full six-month horizon.
 - The Ramadan adjustment for February 2027 rests on three past seasons and was not back-tested.
 - Lead times are assumptions; there are no purchase orders, expiry dates or production capacity data.
-- Machine learning models were not tuned.
